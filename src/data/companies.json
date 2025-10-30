@@ -1,0 +1,903 @@
+{
+  "companies": [
+    {
+      "id": 1,
+      "name": "Tech Solutions Inc",
+      "industry": "Technology",
+      "location": "San Francisco",
+      "employees": 500,
+      "founded": 2010,
+      "description": "Leading software solutions provider specializing in enterprise-level applications and cloud infrastructure. Offers comprehensive digital transformation services with a track record of successful implementations across Fortune 500 companies."
+    },
+    {
+      "id": 2,
+      "name": "Green Energy Co",
+      "industry": "Energy",
+      "location": "Boston",
+      "employees": 300,
+      "founded": 2015,
+      "description": "Renewable energy solutions provider focusing on solar, wind, and energy storage systems. Committed to sustainable development through consulting, installation, and maintenance services for residential and commercial projects."
+    },
+    {
+      "id": 3,
+      "name": "Global Finance Group",
+      "industry": "Finance",
+      "location": "New York",
+      "employees": 1000,
+      "founded": 2005,
+      "description": "International financial services firm offering a wide range of investment, banking, and advisory services. Specializes in wealth management, asset management, and risk management solutions."
+    },
+    {
+      "id": 4,
+      "name": "Digital Dynamics",
+      "industry": "Technology",
+      "location": "Seattle",
+      "employees": 750,
+      "founded": 2012,
+      "description": "Cloud computing solutions provider delivering scalable and secure cloud infrastructure, cloud migration, and cloud management services. Expertise in multi-cloud and hybrid cloud environments."
+    },
+    {
+      "id": 5,
+      "name": "BioTech Innovations",
+      "industry": "Healthcare",
+      "location": "Boston",
+      "employees": 420,
+      "founded": 2008,
+      "description": "Biomedical research and development company specializing in genetic research, drug discovery, and personalized medicine. Committed to advancing healthcare through innovative biotechnologies and therapeutic solutions."
+    },
+    {
+      "id": 6,
+      "name": "EcoSmart Solutions",
+      "industry": "Environmental",
+      "location": "Portland",
+      "employees": 180,
+      "founded": 2017,
+      "description": "Sustainable technology solutions provider focusing on energy efficiency, waste reduction, and resource conservation. Offers innovative products and services for sustainable living and green building."
+    },
+    {
+      "id": 7,
+      "name": "Global Motors",
+      "industry": "Automotive",
+      "location": "Detroit",
+      "employees": 2500,
+      "founded": 1995,
+      "description": "Electric vehicle manufacturing leader producing a wide range of EVs, including cars, trucks, and buses. Committed to accelerating the world's transition to sustainable energy."
+    },
+    {
+      "id": 8,
+      "name": "Smart Retail Co",
+      "industry": "Retail",
+      "location": "Chicago",
+      "employees": 1200,
+      "founded": 2003,
+      "description": "AI-powered retail solutions provider offering smart shelves, automated checkout, and inventory management systems. Enhances the retail experience through technology integration and data analytics."
+    },
+    {
+      "id": 9,
+      "name": "FoodTech Ventures",
+      "industry": "Food",
+      "location": "Austin",
+      "employees": 300,
+      "founded": 2019,
+      "description": "Food delivery technology company specializing in on-demand delivery, meal kits, and restaurant software solutions. Partners with local restaurants and food producers to offer fresh and healthy food options."
+    },
+    {
+      "id": 10,
+      "name": "MediaMax Studios",
+      "industry": "Entertainment",
+      "location": "Los Angeles",
+      "employees": 850,
+      "founded": 2000,
+      "description": "Digital media production company specializing in film, television, and online content. Offers end-to-end production services, including scripting, filming, editing, and post-production."
+    },
+    {
+      "id": 11,
+      "name": "HealthPlus Systems",
+      "industry": "Healthcare",
+      "location": "San Diego",
+      "employees": 600,
+      "founded": 2014,
+      "description": "Healthcare management software provider offering solutions for electronic health records, practice management, and patient engagement. Helps healthcare organizations improve efficiency and reduce costs."
+    },
+    {
+      "id": 12,
+      "name": "EduTech Innovations",
+      "industry": "Education",
+      "location": "Boston",
+      "employees": 350,
+      "founded": 2018,
+      "description": "Technology solutions for education provider specializing in e-learning platforms, virtual classrooms, and educational software. Empowers educators and students with innovative tools and resources."
+    },
+    {
+      "id": 13,
+      "name": "AgriTech Solutions",
+      "industry": "Agriculture",
+      "location": "Des Moines",
+      "employees": 200,
+      "founded": 2016,
+      "description": "Innovative agricultural technologies company specializing in precision farming, crop monitoring, and farm management software. Helps farmers increase yield, reduce waste, and optimize resources."
+    },
+    {
+      "id": 14,
+      "name": "TravelGenix",
+      "industry": "Travel",
+      "location": "Miami",
+      "employees": 450,
+      "founded": 2011,
+      "description": "Travel technology and solutions provider offering online booking, itinerary management, and travel analytics. Enhances the travel experience through innovative technology and personalized services."
+    },
+    {
+      "id": 15,
+      "name": "RealEstate Pro",
+      "industry": "Real Estate",
+      "location": "Los Angeles",
+      "employees": 800,
+      "founded": 2007,
+      "description": "Real estate investment and management company specializing in residential, commercial, and industrial properties. Offers property management, leasing, and real estate consulting services."
+    },
+    {
+      "id": 16,
+      "name": "InsureTech Corp",
+      "industry": "Insurance",
+      "location": "Seattle",
+      "employees": 300,
+      "founded": 2019,
+      "description": "Insurance technology solutions provider offering digital insurance platforms, claims management, and risk assessment tools. Transforms the insurance industry through innovation and technology."
+    },
+    {
+      "id": 17,
+      "name": "Retail Dynamics",
+      "industry": "Retail",
+      "location": "Chicago",
+      "employees": 950,
+      "founded": 2004,
+      "description": "Dynamic retail management solutions provider specializing in point of sale systems, inventory management, and customer engagement tools. Helps retailers optimize operations and enhance the shopping experience."
+    },
+    {
+      "id": 18,
+      "name": "Foodie Finder",
+      "industry": "Food",
+      "location": "Austin",
+      "employees": 250,
+      "founded": 2020,
+      "description": "Restaurant discovery and food delivery platform connecting foodies with local restaurants and chefs. Offers personalized recommendations, reviews, and seamless online ordering."
+    },
+    {
+      "id": 19,
+      "name": "CleanTech Innovations",
+      "industry": "Environmental",
+      "location": "Portland",
+      "employees": 150,
+      "founded": 2018,
+      "description": "Clean technology solutions provider specializing in waste management, recycling, and sustainable materials. Helps businesses and communities reduce environmental impact and promote sustainability."
+    },
+    {
+      "id": 20,
+      "name": "CyberSecure Inc",
+      "industry": "Technology",
+      "location": "San Francisco",
+      "employees": 700,
+      "founded": 2013,
+      "description": "Cybersecurity solutions and consulting firm specializing in threat detection, incident response, and security compliance. Protects organizations from cyber threats and data breaches."
+    },
+    {
+      "id": 21,
+      "name": "DataDriven Insights",
+      "industry": "Analytics",
+      "location": "New York",
+      "employees": 400,
+      "founded": 2017,
+      "description": "Data analytics and business intelligence firm providing data mining, predictive analytics, and data visualization services. Helps organizations make data-driven decisions and improve performance."
+    },
+    {
+      "id": 22,
+      "name": "HealthSync Technologies",
+      "industry": "Healthcare",
+      "location": "Boston",
+      "employees": 350,
+      "founded": 2016,
+      "description": "Health monitoring and analytics solutions provider specializing in remote patient monitoring, chronic disease management, and health data analytics. Empowers patients and healthcare providers with actionable insights."
+    },
+    {
+      "id": 23,
+      "name": "Agile Manufacturing",
+      "industry": "Manufacturing",
+      "location": "Detroit",
+      "employees": 1200,
+      "founded": 2002,
+      "description": "Agile and lean manufacturing solutions provider specializing in custom manufacturing, prototyping, and supply chain management. Helps businesses improve efficiency, reduce costs, and accelerate time to market."
+    },
+    {
+      "id": 24,
+      "name": "SmartHome Innovations",
+      "industry": "Technology",
+      "location": "San Jose",
+      "employees": 500,
+      "founded": 2019,
+      "description": "Smart home technology and automation solutions provider specializing in home security, energy management, and smart appliances. Enhances home comfort, convenience, and security through innovative technology."
+    },
+    {
+      "id": 25,
+      "name": "EcoBuild Construction",
+      "industry": "Construction",
+      "location": "Denver",
+      "employees": 300,
+      "founded": 2014,
+      "description": "Sustainable building solutions provider specializing in green building design, energy-efficient construction, and sustainable materials. Committed to reducing environmental impact and promoting sustainable living."
+    },
+    {
+      "id": 26,
+      "name": "FinTech Innovations",
+      "industry": "Finance",
+      "location": "Miami",
+      "employees": 600,
+      "founded": 2018,
+      "description": "Innovative financial technology solutions provider specializing in mobile payments, digital wallets, and blockchain technology. Transforms the way people and businesses manage and transfer money."
+    },
+    {
+      "id": 27,
+      "name": "MediaFusion",
+      "industry": "Entertainment",
+      "location": "Los Angeles",
+      "employees": 800,
+      "founded": 2001,
+      "description": "Media production and distribution company specializing in film, television, and digital content. Offers a full range of services from development and production to post-production and distribution."
+    },
+    {
+      "id": 28,
+      "name": "RetailTech Solutions",
+      "industry": "Retail",
+      "location": "Chicago",
+      "employees": 450,
+      "founded": 2015,
+      "description": "Technology solutions for retail provider specializing in e-commerce platforms, inventory management, and customer analytics. Helps retailers enhance online presence, optimize operations, and improve customer engagement."
+    },
+    {
+      "id": 29,
+      "name": "FoodChain Labs",
+      "industry": "Food",
+      "location": "Austin",
+      "employees": 200,
+      "founded": 2021,
+      "description": "Blockchain solutions for food industry provider specializing in supply chain transparency, food safety, and traceability. Helps food producers and retailers ensure the integrity and safety of food products."
+    },
+    {
+      "id": 30,
+      "name": "GreenTech Energy",
+      "industry": "Energy",
+      "location": "San Francisco",
+      "employees": 700,
+      "founded": 2010,
+      "description": "Green energy solutions and consulting firm specializing in renewable energy systems, energy efficiency, and sustainability consulting. Helps businesses and communities transition to clean energy and reduce carbon footprint."
+    },
+    {
+      "id": 31,
+      "name": "HealthCatalyst",
+      "industry": "Healthcare",
+      "location": "Boston",
+      "employees": 400,
+      "founded": 2017,
+      "description": "Healthcare data analytics and consulting firm specializing in population health management, clinical analytics, and healthcare operations. Helps healthcare organizations improve quality, reduce costs, and enhance patient outcomes."
+    },
+    {
+      "id": 32,
+      "name": "AgriSolutions",
+      "industry": "Agriculture",
+      "location": "Des Moines",
+      "employees": 250,
+      "founded": 2019,
+      "description": "Agricultural technology and solutions provider specializing in precision agriculture, farm management software, and agricultural drones. Helps farmers optimize crop yield, reduce costs, and improve sustainability."
+    },
+    {
+      "id": 33,
+      "name": "TravelTech Innovations",
+      "industry": "Travel",
+      "location": "Miami",
+      "employees": 300,
+      "founded": 2018,
+      "description": "Technology solutions for travel industry provider specializing in travel booking systems, itinerary management, and travel analytics. Helps travel agencies and tour operators enhance efficiency, improve customer service, and increase revenue."
+    },
+    {
+      "id": 34,
+      "name": "RealTech Innovations",
+      "industry": "Real Estate",
+      "location": "Los Angeles",
+      "employees": 600,
+      "founded": 2016,
+      "description": "Real estate technology solutions provider specializing in property management software, real estate analytics, and virtual tours. Helps real estate professionals improve efficiency, enhance marketing, and increase sales."
+    },
+    {
+      "id": 35,
+      "name": "InsureTech Innovations",
+      "industry": "Insurance",
+      "location": "Seattle",
+      "employees": 350,
+      "founded": 2019,
+      "description": "Innovative insurance technology solutions provider specializing in digital insurance platforms, claims automation, and risk management. Transforms the insurance industry through technology and innovation."
+    },
+    {
+      "id": 36,
+      "name": "Retail Innovations",
+      "industry": "Retail",
+      "location": "Chicago",
+      "employees": 800,
+      "founded": 2003,
+      "description": "Innovative retail solutions and technology provider specializing in smart mirrors, virtual fitting rooms, and AI-powered customer insights. Enhances the retail experience through technology and data analytics."
+    },
+    {
+      "id": 37,
+      "name": "FoodTech Solutions",
+      "industry": "Food",
+      "location": "Austin",
+      "employees": 220,
+      "founded": 2020,
+      "description": "Food technology and innovation company specializing in alternative proteins, lab-grown meat, and sustainable food packaging. Committed to creating a sustainable and healthy food system."
+    },
+    {
+      "id": 38,
+      "name": "CleanTech Solutions",
+      "industry": "Environmental",
+      "location": "Portland",
+      "employees": 180,
+      "founded": 2017,
+      "description": "Clean technology and sustainable solutions provider specializing in renewable energy, energy efficiency, and sustainable transportation. Helps businesses and communities reduce environmental impact and transition to a sustainable future."
+    },
+    {
+      "id": 39,
+      "name": "CyberTech Innovations",
+      "industry": "Technology",
+      "location": "San Francisco",
+      "employees": 900,
+      "founded": 2012,
+      "description": "Innovative cybersecurity solutions provider specializing in network security, endpoint protection, and cloud security. Protects organizations from cyber threats and data breaches."
+    },
+    {
+      "id": 40,
+      "name": "DataTech Solutions",
+      "industry": "Analytics",
+      "location": "New York",
+      "employees": 500,
+      "founded": 2018,
+      "description": "Data analytics and technology solutions provider specializing in big data analytics, machine learning, and data visualization. Helps organizations unlock the value of their data and make data-driven decisions."
+    },
+    {
+      "id": 41,
+      "name": "HealthTech Innovations",
+      "industry": "Healthcare",
+      "location": "Boston",
+      "employees": 450,
+      "founded": 2016,
+      "description": "Innovative health technology solutions provider specializing in telemedicine, health monitoring, and health data analytics. Empowers patients and healthcare providers with technology-enabled health solutions."
+    },
+    {
+      "id": 42,
+      "name": "AgileTech Manufacturing",
+      "industry": "Manufacturing",
+      "location": "Detroit",
+      "employees": 1300,
+      "founded": 2001,
+      "description": "Agile manufacturing and technology solutions provider specializing in robotics, automation, and smart manufacturing. Helps manufacturers improve efficiency, reduce costs, and enhance product quality."
+    },
+    {
+      "id": 43,
+      "name": "SmartOffice Solutions",
+      "industry": "Technology",
+      "location": "San Jose",
+      "employees": 550,
+      "founded": 2020,
+      "description": "Smart office technology and automation solutions provider specializing in office management software, smart lighting, and energy management systems. Enhances workplace efficiency, comfort, and sustainability through technology."
+    },
+    {
+      "id": 44,
+      "name": "EcoSmart Construction",
+      "industry": "Construction",
+      "location": "Denver",
+      "employees": 350,
+      "founded": 2015,
+      "description": "Sustainable construction solutions provider specializing in green building design, energy-efficient construction, and sustainable materials. Committed to reducing environmental impact and promoting sustainable living."
+    },
+    {
+      "id": 45,
+      "name": "FinTech Revolution",
+      "industry": "Finance",
+      "location": "Miami",
+      "employees": 700,
+      "founded": 2019,
+      "description": "Revolutionary financial technology solutions provider specializing in digital banking, robo-advisors, and peer-to-peer lending. Transforms the financial services industry through innovation and technology."
+    },
+    {
+      "id": 46,
+      "name": "MediaTech Studios",
+      "industry": "Entertainment",
+      "location": "Los Angeles",
+      "employees": 900,
+      "founded": 2000,
+      "description": "Media production and technology company specializing in virtual reality, augmented reality, and interactive media. Creates immersive and engaging media experiences for entertainment, education, and training."
+    },
+    {
+      "id": 47,
+      "name": "RetailNext Solutions",
+      "industry": "Retail",
+      "location": "Chicago",
+      "employees": 500,
+      "founded": 2014,
+      "description": "Next-gen retail technology solutions provider specializing in AI-powered analytics, personalized marketing, and customer engagement solutions. Helps retailers enhance customer experience and drive sales."
+    },
+    {
+      "id": 48,
+      "name": "FoodLink Technologies",
+      "industry": "Food",
+      "location": "Austin",
+      "employees": 250,
+      "founded": 2021,
+      "description": "Connecting food producers and consumers through innovative technology solutions. Offers a platform for local food producers to reach consumers directly."
+    },
+    {
+      "id": 49,
+      "name": "GreenWave Energy",
+      "industry": "Energy",
+      "location": "San Francisco",
+      "employees": 800,
+      "founded": 2011,
+      "description": "Wave energy solutions and technology provider specializing in the development and deployment of wave energy converters and other marine energy technologies. Committed to advancing the blue economy and sustainable energy solutions."
+    },
+    {
+      "id": 50,
+      "name": "HealthBridge Technologies",
+      "industry": "Healthcare",
+      "location": "Boston",
+      "employees": 600,
+      "founded": 2018,
+      "description": "Bridging technology and healthcare through innovative solutions for telehealth, remote patient monitoring, and health data interoperability. Empowers patients and providers with seamless access to health information and services."
+    },
+    {
+      "id": 51,
+      "name": "AgriTech Innovations",
+      "industry": "Agriculture",
+      "location": "Des Moines",
+      "employees": 300,
+      "founded": 2019,
+      "description": "Innovative technologies for agriculture provider specializing in precision farming, agricultural drones, and farm management software. Helps farmers optimize resources, increase yield, and improve sustainability."
+    },
+    {
+      "id": 52,
+      "name": "TravelWise Technologies",
+      "industry": "Travel",
+      "location": "Miami",
+      "employees": 400,
+      "founded": 2017,
+      "description": "Smart travel solutions and technology provider specializing in travel planning, booking, and itinerary management. Offers personalized travel recommendations and seamless booking experiences."
+    },
+    {
+      "id": 53,
+      "name": "RealEstate Tech",
+      "industry": "Real Estate",
+      "location": "Los Angeles",
+      "employees": 700,
+      "founded": 2015,
+      "description": "Technology solutions for real estate provider specializing in property listing platforms, virtual tours, and real estate analytics. Helps buyers, sellers, and agents navigate the real estate market with confidence."
+    },
+    {
+      "id": 54,
+      "name": "InsureTech Solutions",
+      "industry": "Insurance",
+      "location": "Seattle",
+      "employees": 400,
+      "founded": 2018,
+      "description": "Insurance solutions powered by technology provider specializing in digital insurance platforms, claims automation, and risk management. Transforms the insurance experience through innovation and technology."
+    },
+    {
+      "id": 55,
+      "name": "Retail Visionaries",
+      "industry": "Retail",
+      "location": "Chicago",
+      "employees": 600,
+      "founded": 2002,
+      "description": "Visionary retail solutions and technology provider specializing in customer experience, store design, and retail technology integration. Helps retailers create engaging and efficient shopping environments."
+    },
+    {
+      "id": 56,
+      "name": "FoodTech Innovations",
+      "industry": "Food",
+      "location": "Austin",
+      "employees": 280,
+      "description": "Innovative solutions for the food industry provider specializing in food safety, quality assurance, and supply chain transparency. Helps food businesses ensure the safety and quality of their products."
+    },
+    {
+      "id": 57,
+      "name": "CleanTech Ventures",
+      "industry": "Environmental",
+      "location": "Portland",
+      "employees": 220,
+      "founded": 2019,
+      "description": "Venture solutions for clean technology provider specializing in sustainable energy, waste management, and resource conservation. Invests in and supports the growth of clean tech startups and initiatives."
+    },
+    {
+      "id": 58,
+      "name": "CyberDefense Solutions",
+      "industry": "Technology",
+      "location": "San Francisco",
+      "employees": 950,
+      "founded": 2011,
+      "description": "Cyber defense and security solutions provider specializing in threat intelligence, incident response, and security consulting. Protects organizations from cyber threats and helps them respond to security incidents."
+    },
+    {
+      "id": 59,
+      "name": "DataScience Innovations",
+      "industry": "Analytics",
+      "location": "New York",
+      "employees": 550,
+      "founded": 2019,
+      "description": "Innovations in data science and analytics provider specializing in machine learning, predictive modeling, and data visualization. Helps organizations leverage data science to drive business success."
+    },
+    {
+      "id": 60,
+      "name": "HealthAI Technologies",
+      "industry": "Healthcare",
+      "location": "Boston",
+      "employees": 500,
+      "founded": 2018,
+      "description": "AI-powered health technology solutions provider specializing in predictive analytics, personalized medicine, and remote patient monitoring. Empowers healthcare providers with AI-driven insights and tools."
+    },
+    {
+      "id": 61,
+      "name": "Agile Robotics",
+      "industry": "Manufacturing",
+      "location": "Detroit",
+      "employees": 1400,
+      "founded": 2000,
+      "description": "Robotics and automation in manufacturing specialist providing robotic process automation, industrial robots, and automation consulting. Helps manufacturers improve efficiency, reduce costs, and enhance product quality."
+    },
+    {
+      "id": 62,
+      "name": "SmartCity Solutions",
+      "industry": "Technology",
+      "location": "San Jose",
+      "employees": 600,
+      "founded": 2021,
+      "description": "Smart city technology and solutions provider specializing in intelligent transportation systems, smart grid technology, and urban analytics. Helps cities and communities improve sustainability, efficiency, and quality of life."
+    },
+    {
+      "id": 63,
+      "name": "EcoFriendly Construction",
+      "industry": "Construction",
+      "location": "Denver",
+      "employees": 400,
+      "founded": 2016,
+      "description": "Eco-friendly construction and design firm specializing in sustainable architecture, green building materials, and energy-efficient construction practices. Committed to protecting the environment and promoting sustainable development."
+    },
+    {
+      "id": 64,
+      "name": "FinTech Disruptors",
+      "industry": "Finance",
+      "location": "Miami",
+      "employees": 800,
+      "founded": 2020,
+      "description": "Disruptive innovations in financial technology provider specializing in digital currencies, blockchain technology, and decentralized finance. Transforms the financial services industry through innovation and technology."
+    },
+    {
+      "id": 65,
+      "name": "MediaMinds Studios",
+      "industry": "Entertainment",
+      "location": "Los Angeles",
+      "employees": 1000,
+      "founded": 2001,
+      "description": "Creative media production and technology company specializing in film, television, and digital media. Offers a full range of services from concept development and production to post-production and distribution."
+    },
+    {
+      "id": 66,
+      "name": "Retail Evolution",
+      "industry": "Retail",
+      "location": "Chicago",
+      "employees": 700,
+      "founded": 2013,
+      "description": "Evolving retail solutions and technology provider specializing in omnichannel retailing, customer experience, and retail analytics. Helps retailers adapt to changing consumer behaviors and market trends."
+    },
+    {
+      "id": 67,
+      "name": "FoodTech Connect",
+      "industry": "Food",
+      "location": "Austin",
+      "employees": 300,
+      "founded": 2021,
+      "description": "Connecting food tech innovators and entrepreneurs with resources, funding, and expertise. Supports the growth of food tech startups and initiatives."
+    },
+    {
+      "id": 68,
+      "name": "GreenEnergy Solutions",
+      "industry": "Energy",
+      "location": "San Francisco",
+      "employees": 900,
+      "founded": 2012,
+      "description": "Innovative energy solutions and consulting firm specializing in renewable energy, energy storage, and energy efficiency. Helps businesses and communities transition to sustainable energy sources."
+    },
+    {
+      "id": 69,
+      "name": "HealthTech Connect",
+      "industry": "Healthcare",
+      "location": "Boston",
+      "employees": 450,
+      "founded": 2019,
+      "description": "Connecting health tech innovators and entrepreneurs with resources, funding, and expertise. Supports the growth of health tech startups and initiatives."
+    },
+    {
+      "id": 70,
+      "name": "AgriTech Connect",
+      "industry": "Agriculture",
+      "location": "Des Moines",
+      "employees": 350,
+      "founded": 2020,
+      "description": "Connecting agricultural tech innovators and entrepreneurs with resources, funding, and expertise. Supports the growth of agri-tech startups and initiatives."
+    },
+    {
+      "id": 71,
+      "name": "TravelTech Connect",
+      "industry": "Travel",
+      "location": "Miami",
+      "employees": 500,
+      "founded": 2018,
+      "description": "Connecting travel tech innovators and entrepreneurs with resources, funding, and expertise. Supports the growth of travel tech startups and initiatives."
+    },
+    {
+      "id": 72,
+      "name": "RealEstate Connect",
+      "industry": "Real Estate",
+      "location": "Los Angeles",
+      "employees": 800,
+      "founded": 2017,
+      "description": "Connecting real estate tech innovators and entrepreneurs with resources, funding, and expertise. Supports the growth of real estate tech startups and initiatives."
+    },
+    {
+      "id": 73,
+      "name": "InsureTech Connect",
+      "industry": "Insurance",
+      "location": "Seattle",
+      "employees": 500,
+      "founded": 2020,
+      "description": "Connecting insurance tech innovators and entrepreneurs with resources, funding, and expertise. Supports the growth of insurtech startups and initiatives."
+    },
+    {
+      "id": 74,
+      "name": "RetailTech Connect",
+      "industry": "Retail",
+      "location": "Chicago",
+      "employees": 800,
+      "founded": 2010,
+      "description": "Connecting retail tech innovators and entrepreneurs with resources, funding, and expertise. Supports the growth of retail tech startups and initiatives."
+    },
+    {
+      "id": 75,
+      "name": "FoodTech Hub",
+      "industry": "Food",
+      "location": "Austin",
+      "employees": 350,
+      "founded": 2021,
+      "description": "Food tech innovation hub supporting startups and initiatives in the food technology sector. Provides resources, funding, and expertise to food tech innovators."
+    },
+    {
+      "id": 76,
+      "name": "CleanTech Hub",
+      "industry": "Environmental",
+      "location": "Portland",
+      "employees": 300,
+      "founded": 2019,
+      "description": "Clean tech innovation hub supporting startups and initiatives in the clean technology sector. Provides resources, funding, and expertise to clean tech innovators."
+    },
+    {
+      "id": 77,
+      "name": "CyberTech Hub",
+      "industry": "Technology",
+      "location": "San Francisco",
+      "employees": 1000,
+      "founded": 2011,
+      "description": "Cyber technology innovation hub supporting startups and initiatives in the cybersecurity sector. Provides resources, funding, and expertise to cyber tech innovators."
+    },
+    {
+      "id": 78,
+      "name": "DataTech Hub",
+      "industry": "Analytics",
+      "location": "New York",
+      "employees": 600,
+      "founded": 2020,
+      "description": "Data technology innovation hub supporting startups and initiatives in the data technology sector. Provides resources, funding, and expertise to data tech innovators."
+    },
+    {
+      "id": 79,
+      "name": "HealthTech Hub",
+      "industry": "Healthcare",
+      "location": "Boston",
+      "employees": 550,
+      "founded": 2018,
+      "description": "Health technology innovation hub supporting startups and initiatives in the health tech sector. Provides resources, funding, and expertise to health tech innovators."
+    },
+    {
+      "id": 80,
+      "name": "AgileTech Hub",
+      "industry": "Manufacturing",
+      "location": "Detroit",
+      "employees": 1500,
+      "founded": 2000,
+      "description": "Agile manufacturing innovation hub supporting startups and initiatives in the manufacturing sector. Provides resources, funding, and expertise to manufacturing innovators."
+    },
+    {
+      "id": 81,
+      "name": "SmartCity Hub",
+      "industry": "Technology",
+      "location": "San Jose",
+      "employees": 700,
+      "founded": 2021,
+      "description": "Smart city technology innovation hub supporting startups and initiatives in the smart city sector. Provides resources, funding, and expertise to smart city innovators."
+    },
+    {
+      "id": 82,
+      "name": "EcoSmart Hub",
+      "industry": "Construction",
+      "location": "Denver",
+      "employees": 400,
+      "founded": 2016,
+      "description": "Eco-friendly construction innovation hub supporting startups and initiatives in the sustainable construction sector. Provides resources, funding, and expertise to eco-friendly construction innovators."
+    },
+    {
+      "id": 83,
+      "name": "FinTech Nexus",
+      "industry": "Finance",
+      "location": "Miami",
+      "employees": 900,
+      "founded": 2020,
+      "description": "FinTech innovation and networking hub supporting startups and initiatives in the financial technology sector. Provides resources, funding, and expertise to FinTech innovators."
+    },
+    {
+      "id": 84,
+      "name": "MediaMinds Hub",
+      "industry": "Entertainment",
+      "location": "Los Angeles",
+      "employees": 1100,
+      "founded": 2001,
+      "description": "Media and entertainment innovation hub supporting startups and initiatives in the media and entertainment sector. Provides resources, funding, and expertise to media and entertainment innovators."
+    },
+    {
+      "id": 85,
+      "name": "Retail Innovators",
+      "industry": "Retail",
+      "location": "Chicago",
+      "employees": 900,
+      "founded": 2013,
+      "description": "Retail innovation and technology hub supporting startups and initiatives in the retail sector. Provides resources, funding, and expertise to retail innovators."
+    },
+    {
+      "id": 86,
+      "name": "FoodTech Pioneers",
+      "industry": "Food",
+      "location": "Austin",
+      "employees": 400,
+      "founded": 2021,
+      "description": "Pioneering food tech innovations provider specializing in alternative proteins, lab-grown meat, and sustainable food packaging. Committed to creating a sustainable and healthy food system."
+    },
+    {
+      "id": 87,
+      "name": "CleanTech Pioneers",
+      "industry": "Environmental",
+      "location": "Portland",
+      "employees": 350,
+      "founded": 2019,
+      "description": "Pioneering clean tech solutions provider specializing in renewable energy, energy efficiency, and sustainable transportation. Helps businesses and communities reduce environmental impact and transition to a sustainable future."
+    },
+    {
+      "id": 88,
+      "name": "CyberTech Pioneers",
+      "industry": "Technology",
+      "location": "San Francisco",
+      "employees": 1200,
+      "founded": 2011,
+      "description": "Pioneering cyber technology solutions provider specializing in network security, endpoint protection, and cloud security. Protects organizations from cyber threats and data breaches."
+    },
+    {
+      "id": 89,
+      "name": "DataTech Pioneers",
+      "industry": "Analytics",
+      "location": "New York",
+      "employees": 700,
+      "founded": 2020,
+      "description": "Pioneering data technology solutions provider specializing in big data analytics, machine learning, and data visualization. Helps organizations unlock the value of their data and make data-driven decisions."
+    },
+    {
+      "id": 90,
+      "name": "HealthTech Pioneers",
+      "industry": "Healthcare",
+      "location": "Boston",
+      "employees": 650,
+      "founded": 2018,
+      "description": "Pioneering health technology solutions provider specializing in telemedicine, health monitoring, and health data analytics. Empowers patients and healthcare providers with technology-enabled health solutions."
+    },
+    {
+      "id": 91,
+      "name": "AgileTech Pioneers",
+      "industry": "Manufacturing",
+      "location": "Detroit",
+      "employees": 1600,
+      "founded": 2000,
+      "description": "Pioneering agile manufacturing solutions provider specializing in custom manufacturing, prototyping, and supply chain management. Helps businesses improve efficiency, reduce costs, and accelerate time to market."
+    },
+    {
+      "id": 92,
+      "name": "SmartCity Pioneers",
+      "industry": "Technology",
+      "location": "San Jose",
+      "employees": 800,
+      "founded": 2021,
+      "description": "Pioneering smart city technologies provider specializing in intelligent transportation systems, smart grid technology, and urban analytics. Helps cities and communities improve sustainability, efficiency, and quality of life."
+    },
+    {
+      "id": 93,
+      "name": "EcoSmart Pioneers",
+      "industry": "Construction",
+      "location": "Denver",
+      "employees": 500,
+      "founded": 2016,
+      "description": "Pioneering eco-friendly construction provider specializing in sustainable architecture, green building materials, and energy-efficient construction practices. Committed to protecting the environment and promoting sustainable development."
+    },
+    {
+      "id": 94,
+      "name": "FinTech Visionaries",
+      "industry": "Finance",
+      "location": "Miami",
+      "employees": 1000,
+      "founded": 2020,
+      "description": "Visionary FinTech solutions and networking provider specializing in digital currencies, blockchain technology, and decentralized finance. Transforms the financial services industry through innovation and technology."
+    },
+    {
+      "id": 95,
+      "name": "MediaMinds Visionaries",
+      "industry": "Entertainment",
+      "location": "Los Angeles",
+      "employees": 1200,
+      "founded": 2001,
+      "description": "Visionary media and entertainment solutions provider specializing in film, television, and digital media. Offers a full range of services from concept development and production to post-production and distribution."
+    },
+    {
+      "id": 96,
+      "name": "Retail Visionaries Hub",
+      "industry": "Retail",
+      "location": "Chicago",
+      "employees": 1000,
+      "founded": 2013,
+      "description": "Hub for retail visionaries and innovators providing resources, networking, and support for retail startups and initiatives. Committed to advancing innovation and excellence in retail technology and solutions."
+    },
+    {
+      "id": 97,
+      "name": "FoodTech Mavericks",
+      "industry": "Food",
+      "location": "Austin",
+      "employees": 500,
+      "founded": 2021,
+      "description": "Mavericks of food tech innovation specializing in alternative proteins, lab-grown meat, and sustainable food packaging. Committed to creating a sustainable and healthy food system."
+    },
+    {
+      "id": 98,
+      "name": "SpaceX Solutions",
+      "industry": "Aerospace",
+      "location": "Houston",
+      "employees": 1500,
+      "founded": 2011,
+      "description": "Pioneering space technology innovations with focus on reusable rocket technology and satellite communications. Developing cutting-edge propulsion systems and advanced materials for space exploration."
+    },
+    {
+      "id": 99,
+      "name": "FinTech Forward",
+      "industry": "Finance",
+      "location": "Miami",
+      "employees": 400,
+      "founded": 2016,
+      "description": "Revolutionary digital banking solutions transforming the financial services landscape. Provides AI-powered fraud detection and blockchain-based secure transaction processing."
+    },
+    {
+      "id": 100,
+      "name": "MetaVerse Technologies",
+      "industry": "Technology",
+      "location": "San Jose",
+      "employees": 600,
+      "founded": 2020,
+      "description": "Creating immersive virtual reality platforms for next-generation digital experiences. Developing advanced AR/VR solutions for enterprise training, education, and entertainment sectors."
+    }
+  ]
+}
